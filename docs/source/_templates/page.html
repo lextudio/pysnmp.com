@@ -16,6 +16,11 @@
 
 {{ super() }}
 
+<p class="cookie-links" data-ads>
+  <a href="{{ pathto('privacy') if hasdoc('privacy') else 'https://docs.lextudio.com/snmp/privacy' }}">Privacy</a> ·
+  <button type="button" class="cookie-settings" hidden>Cookie settings</button>
+</p>
+
 <!-- <div>
   <div style="text-align: center; font-size: small; margin: 5px; color: gray">Advertisement</div>
   <script type="text/javascript" src="https://udbaa.com/bnr.php?section=Bottom&pub=765231&format=728x90&ga=g&bg=1"></script>
