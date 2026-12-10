@@ -3,9 +3,9 @@ Privacy Policy
 
 This privacy policy was last updated on 2026-12-10.
 
-This privacy policy describes how PySNMP and its affiliates
-("we", "us", or "our") collects, uses, and discloses your information when you
-use our documentation site (the "Service").
+This privacy policy describes how LeXtudio Inc. ("we", "us", or "our") collects,
+uses, and discloses your information when you use our documentation site (the
+"Service").
 
 It also applies to the documentation of PySNMP, PySMI, and the related SNMP tools
 on docs.lextudio.com that link to this page.
